@@ -1,9 +1,9 @@
 # Extended Dictionaries
 
 ## Table Of Contents
-[[Finding keys by index|finding-a-key-by-index]]
+(Finding a key by index)[#1]
 
-## Finding a key by index
+## Finding a key by index <a name="1"></a>
 To find a key by index, you’ll need to call the `key_at()` method.
 This method takes one argument, called *index*, which specifies the index of the key you would like to retrieve, and returns the key at the specified index.
 
