@@ -1,11 +1,11 @@
 # Extended Dictionaries
 
 ## Table Of Contents
-- Finding elements by index
+- [Finding elements by index](https://github.com/IzaCoder/PyHance/wiki/Dictionaries#finding-elements-by-index)
     - [Finding a key by index](https://github.com/IzaCoder/PyHance/wiki/Dictionaries#finding-a-key-by-index-)
     - [Finding a value by index](https://github.com/IzaCoder/PyHance/wiki/Dictionaries#finding-a-value-by-index)
     - [Finding a key-value pair by index](https://github.com/IzaCoder/PyHance/wiki/Dictionaries#finding-a-key-value-pair-by-index)
-- Getting the index of elements
+- [Getting the index of elements](https://github.com/IzaCoder/PyHance/wiki/Dictionaries#getting-the-index-of-elements-1)
     - [Getting the index of a key](https://github.com/IzaCoder/PyHance/wiki/Dictionaries#finding-a-key-value-pair-by-index)
     - [Getting the index of a value](https://github.com/IzaCoder/PyHance/wiki/Dictionaries#getting-the-index-of-a-value)
     - [Getting the index of a key-value pair](https://github.com/IzaCoder/PyHance/wiki/Dictionaries#getting-the-index-of-a-key-value-pair)
