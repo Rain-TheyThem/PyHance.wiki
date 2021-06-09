@@ -1,5 +1,7 @@
 # Extended Dictionaries
 
+## Table Of Contents
+[[Finding keys by index|#finding-a-key-by-index]]
 
 ## Finding a key by index
 To find a key by index, you’ll need to call the `key_at()` method.
