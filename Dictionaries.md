@@ -1,9 +1,6 @@
 # Extended Dictionaries
 
 ## Methods
-- `key_at()`
-- `value_at()`
-- `item_at()`
 
 ### Finding a key by index
 To find a key by index, you’ll need to call the `key_at(index)` method.
