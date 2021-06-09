@@ -60,3 +60,15 @@ from pyhance.dict import dictionary
 di = dictionary({"a": 1, "b": 2})
 print(di.value_index("b")) # this prints the index of the key, which in this case, is 1
 ```
+
+## Getting the index of a key-value pair
+To get the index of a key-value pair, you'll need to call the `item_index()` method.
+This method takes one argument, called *item*, which specifies the key-value pair to get the index of, and returns the index of the key-value pair.
+
+Example:
+```python
+from pyhance.dict import dictionary
+
+di = dictionary({"a": 1, "b": 2})
+print(di.item_index({"b": 2}) # this prints the index of the key-value pair, which in this case, is 1
+```
