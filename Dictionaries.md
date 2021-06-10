@@ -13,7 +13,7 @@ To find a key by index, you’ll need to call the `key_at()` method.
 ### Parameters
 #### Index
 The `index` argument is used to specify the index of the key you would like to retrieve.
-The `index parameter accepts values of type `int`, and will raise a `TypeError` when a value of another type is passed.
+The `index` parameter accepts values of type `int`, and will raise a `TypeError` when a value of another type is passed.
 
 
 Example:
