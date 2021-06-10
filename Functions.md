@@ -1,6 +1,8 @@
-# Table Of Contents
+This module defines two additional functions:
 - [haversine](https://github.com/IzaCoder/PyHance/wiki/Functions#haversine)
 - [range_](https://github.com/IzaCoder/PyHance/wiki/Functions#range_-wip)
+
+So, what do they do?
 
 # haversine
 The `haversine` function requires two arguments, *point1* and *point2* (both of type tuple or list). It also accepts one default parameter, called *sigfigs*, which defaults to 2, and specifies the number of digits after the decimal point.
