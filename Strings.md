@@ -1,6 +1,6 @@
 # Table Of Contents
-- [Creating a `string` object](https://github.com/IzaCoder/PyHance/wiki/String#creating-a-string)
-- [Removing an item from the string](https://github.com/IzaCoder/PyHance/wiki/String#removing-an-item-from-the-string)
+- [Creating a `string` object](https://github.com/IzaCoder/PyHance/wiki/Strings#creating-a-string)
+- [Removing an item from the string](https://github.com/IzaCoder/PyHance/wiki/Strings#removing-an-item-from-the-string)
 
 # Creating a string
 To create a `string` object, create an instance of the `string` class.
