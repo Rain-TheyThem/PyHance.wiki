@@ -1,5 +1,5 @@
 # Table Of Contents
-- Haversine
+- [Haversine](https://github.com/IzaCoder/PyHance/wiki/Functions#haversine)
 - Range
 
 # Haversine
