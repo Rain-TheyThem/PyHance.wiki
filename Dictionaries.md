@@ -10,7 +10,11 @@
 # Finding elements by index
 ## Finding a key by index
 To find a key by index, you’ll need to call the `key_at()` method.
-This method takes one argument, called *index*, which specifies the index of the key you would like to retrieve, and returns the key at the specified index.
+### Parameters
+#### Index
+The `index` argument is used to specify the index of the key you would like to retrieve.
+The `index parameter accepts values of type `int`, and will raise a `TypeError` when a value of another type is passed.
+
 
 Example:
 ```python
