@@ -1,8 +1,8 @@
 # Table Of Contents
-- [Haversine](https://github.com/IzaCoder/PyHance/wiki/Functions#haversine)
-- Range
+- [haversine](https://github.com/IzaCoder/PyHance/wiki/Functions#haversine)
+- [range_](https://github.com/IzaCoder/PyHance/wiki/Functions#range_-wip)
 
-# Haversine
+# haversine
 The `haversine` function requires two arguments, *point1* and *point2* (both of type tuple or list). It also accepts one default parameter, called *sigfigs*, which defaults to 2, and specifies the number of digits after the decimal point.
 
 An example with all numbers after the decimal place shown
@@ -32,7 +32,7 @@ print(haversine(point_1, point_2))
 > The formula the haversine uses is:
 > √(x2 - x1)**2 + (x2 - x1)**2
 
-# Range_ (**WIP**)
+# range_ (**WIP**)
 The `range_()` function requires one argument, *stop* (of type `int`), which specifies when to stop counting. It also accepts three optional parameters, stated in the following list.
 - inclusive (defaults to 0):
 specifies the number at which to start
