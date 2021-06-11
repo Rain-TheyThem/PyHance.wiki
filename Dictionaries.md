@@ -10,7 +10,7 @@
 # Finding elements by index
 ## Finding a key by index
 To find a key by index, you’ll need to call the `key_at()` method.
-### Parameters
+### Arguments
 #### Index
 The `index` argument is used to specify the index of the key you would like to retrieve.
 The `index` parameter accepts values of type `int`, and will raise a `TypeError` when a value of another type is passed.
@@ -34,7 +34,7 @@ print(di.key_at(2)) # prints the key at index 2, which in this case, is "Create"
 
 ## Finding a value by index
 To find a value by index, you’ll need to call the `value_at()` method.
-### Parameters
+### Arguments
 #### Index
 The `index` argument is used to specify the index of the value you would like to retrieve.
 The `index` parameter accepts values of type `int`, and will raise a `TypeError` when a value of another type is passed.
@@ -58,7 +58,7 @@ print(di.value_at(2)) # prints the value at index 1, which in this case, is "Har
 
 ## Finding a key-value pair by index
 To find a key-value pair by index, you’ll need to call the `item_at()` method.
-### Parameters
+### Arguments
 #### Index
 The `index` argument is used to specify the index of the key-value pair you would like to retrieve.
 The `index` parameter accepts values of type `int`, and will raise a `TypeError` when a value of another type is passed.
@@ -83,27 +83,20 @@ print(di.item_at(0)) # prints the key-value pair at index 0, which in this case,
 # Getting the index of elements
 ## Getting the index of a key
 To get the index of a key, you'll need to call the `key_index()` method.
-This method takes one argument, called *key*, which specifies the key to get the index of, and returns the index of the key.
+### Arguments
+#### Key
+The `key` argument is used to specify the index of the key you would like to retrieve.
+The `key` parameter accepts values of all immutable types, and will raise a `TypeError` when a mutable value is passed.
 
-Example:
+
+Example
 ```python
 from pyhance.dict import dictionary
 
 di = dictionary({"a": 1, "b": 2})
-print(di.key_index("b")) # this prints the index of the key, which in this case, is 1
+print(di.key_index("a")) # prints index of the key "a", which in this case, is 0
 ```
 
-## Getting the index of a value
-To get the index of a value, you'll need to call the `value_index()` method.
-This method takes one argument, called *value*, which specifies the value to get the index of, and returns the index of the value.
-
-Example:
-```python
-from pyhance.dict import dictionary
-
-di = dictionary({"a": 1, "b": 2})
-print(di.value_index("b")) # this prints the index of the key, which in this case, is 1
-```
 
 ## Getting the index of a key-value pair
 To get the index of a key-value pair, you'll need to call the `item_index()` method.
