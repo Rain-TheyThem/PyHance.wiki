@@ -36,7 +36,7 @@ print(haversine(point_1, point_2))
 
 # range_ (**WIP**)
 The `range_()` function requires one argument, *stop* (of type `int`), which specifies when to stop counting. It also accepts three optional parameters, stated in the following list.
-- inclusive (defaults to 0):
+- start (defaults to 0):
 specifies the number at which to start
 - step (defaults to 1):
 specifies the number to increment the counter by
