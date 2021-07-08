@@ -1,5 +1,7 @@
 # haversine
 The `haversine` function accepts two tuples or lists of coordinates to find the distance between, using the [haversine formula (wikipedia article).](https://en.wikipedia.org/wiki/Haversine_formula)
+## Input
+The `haversine` function takes two iterables (lists or tuples), of which the first item in each is the x coordinate, and the second is the y coordinate.
 ## Examples
 Example 1
 ```python
