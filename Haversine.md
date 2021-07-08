@@ -25,5 +25,5 @@ print(haversine(point_1, point_2))
 
 > **Nerdy Note**
 >
-> The formula the haversine uses is:
+> The formula the haversine function uses is:
 > √(x2 - x1)**2 + (x2 - x1)**2
