@@ -1,21 +1,29 @@
 # haversine
-The `haversine` function accepts two tuples or lists of coordinates to find the distance between, using the [haversine formula (wikipedia article).](https://en.wikipedia.org/wiki/Haversine_formula)
-## Input
-The `haversine` function takes two iterables (lists or tuples), of which the first item in each is the x coordinate, and the second is the y coordinate.
-## Examples
-Example 1
-```python
-from pyhance.haversine import haversine
-print(haversine((0, 1), (0, 1))
-```
-Example 2
-```python
-from pyhance.haversine import haversine
+The `haversine` function requires two arguments, *point1* and *point2* (both of type tuple or list). It also accepts one default parameter, called *sigfigs*, which defaults to 2, and specifies the number of digits after the decimal point.
 
-lat = 1.200982094857028657
-lon = 8.90837450298759267025
-lat2 = 50.02970298805467
-lon2 = 29.0987650397
+An example with all numbers after the decimal place shown
+```python
+from pyhance.functions.haversine import haversine
 
-print(haversine((lat, long), (lat2, lon2))
+point_1 = (0, 0)
+point_2 = (1, 1)
+
+print(haversine(point_1, point_2, sigfigs=None))
+# prints 1.4142135623730951
 ```
+
+Another example where no sigfigs are specified
+```python
+from pyhance.functions.haversine import haversine
+
+point_1 = (0, 0)
+point_2 = (1, 1)
+
+print(haversine(point_1, point_2))
+# prints 1.41
+```
+
+> **Nerdy Note**
+>
+> The formula the haversine uses is:
+> √(x2 - x1)**2 + (x2 - x1)**2
