@@ -24,6 +24,12 @@ print(st2) # prints "Heo"
 To copy a string, create a new variable and call the `copy()` method on the old string.
 ```python
 st = string("Jello Jam got a Job in Jamming Jazz.")
-st2 = copy()
+st2 = st.copy()
 print(st2) # prints "Jello Jam got a Job in Jamming Jazz."
 ```
+
+# Reversing a string
+To reverse a string, create a new variable and call the `reverse()` method on the old string.
+Optional parameters:
+- start: the index to start the reversing at
+- stop: the index to stop reversing at
