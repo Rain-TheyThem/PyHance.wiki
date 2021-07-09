@@ -19,3 +19,11 @@ st = string("Hello")
 st2 = st.remove("l")
 print(st2) # prints "Heo"
 ```
+
+# Copying a string
+To copy a string, create a new variable and call the `copy()` method on the old string.
+```python
+st = string("Jello Jam got a Job in Jamming Jazz.")
+st2 = copy()
+print(st2) # prints "Jello Jam got a Job in Jamming Jazz."
+```
