@@ -28,8 +28,14 @@ st2 = st.copy()
 print(st2) # prints "Jello Jam got a Job in Jamming Jazz."
 ```
 
-# Reversing a string
+# Reversing a string (WIP)
 To reverse a string, create a new variable and call the `reverse()` method on the old string.
 Optional parameters:
-- start: the index to start the reversing at
-- stop: the index to stop reversing at
+- start: the index to start the reversing at (defaults to 0)
+- stop: the index to stop reversing at (defaults to -1, the last character in the string)
+```python
+st = string("Happy Harper Helped Haley win the Hackathon.")
+st2 = st.reverse()
+print(st2) # prints ".nohtakcaH eht niw yelaH depleH repraH yppaH"
+# note: that was hand typed, so fix it if there's a typo!
+```
